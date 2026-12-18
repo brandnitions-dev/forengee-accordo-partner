@@ -1,0 +1,380 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex,nofollow">
+  <title>Accordo di collaborazione — Partner Italia</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,8..72,400;0,8..72,600;0,8..72,700;1,8..72,400&family=Public+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --ink: #1c1915;
+      --muted: #5c564c;
+      --green: #0f6e56;
+      --rule: #c8c0b4;
+      --paper: #f6f3ec;
+      --steel: #141816;
+      --stamp: #9c1c22;
+    }
+    * { box-sizing: border-box; }
+    html, body { margin: 0; background: #ece7dc; color: var(--ink); }
+    body {
+      font-family: "Newsreader", Georgia, serif;
+      font-size: 16.5px;
+      line-height: 1.55;
+    }
+    .bar {
+      background: var(--steel);
+      color: #fff;
+      padding: 14px 22px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 16px;
+      position: sticky;
+      top: 0;
+      z-index: 5;
+    }
+    .bar strong { font-family: "Public Sans", sans-serif; font-size: 12px; letter-spacing: .04em; }
+    .bar span { font-family: "Public Sans", sans-serif; font-size: 12px; opacity: .75; }
+    .actions { display: flex; gap: 8px; flex-wrap: wrap; }
+    .actions button, .actions a {
+      font-family: "Public Sans", sans-serif;
+      font-size: 12px;
+      font-weight: 600;
+      border: 0;
+      background: var(--green);
+      color: #fff;
+      padding: 8px 12px;
+      cursor: pointer;
+      text-decoration: none;
+    }
+    .actions a.ghost, .actions button.ghost {
+      background: transparent;
+      color: #fff;
+      border: 1px solid #3a403c;
+    }
+    .sheet {
+      width: min(820px, calc(100% - 32px));
+      margin: 28px auto 80px;
+      background: var(--paper);
+      padding: 42px 48px 56px;
+      box-shadow: 0 18px 50px rgba(28, 25, 21, .12);
+      border-top: 6px solid var(--green);
+    }
+    .kicker {
+      font-family: "Public Sans", sans-serif;
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: .14em;
+      color: var(--green);
+      margin: 0 0 8px;
+    }
+    h1 {
+      font-size: 28px;
+      line-height: 1.15;
+      margin: 0 0 8px;
+      font-weight: 700;
+    }
+    .lede { color: var(--muted); font-style: italic; margin: 0 0 28px; }
+    .parties {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 28px;
+      padding: 4px 0 22px;
+      border-bottom: 1px solid var(--rule);
+      margin-bottom: 22px;
+    }
+    .party h2 {
+      font-family: "Public Sans", sans-serif;
+      font-size: 11px;
+      letter-spacing: .12em;
+      color: var(--green);
+      margin: 0 0 10px;
+      font-weight: 700;
+    }
+    .party p { margin: 0; font-size: 15px; line-height: 1.5; }
+    label.line {
+      display: grid;
+      grid-template-columns: 118px 1fr;
+      gap: 8px;
+      align-items: baseline;
+      margin: 5px 0;
+      font-size: 15px;
+    }
+    label.line span { color: var(--muted); font-size: 13px; font-family: "Public Sans", sans-serif; }
+    input[type=text], input[type=email] {
+      font: inherit;
+      border: 0;
+      border-bottom: 1px solid var(--rule);
+      background: transparent;
+      padding: 2px 0;
+      width: 100%;
+      color: var(--ink);
+    }
+    input:focus { outline: none; border-bottom-color: var(--green); }
+    h3 {
+      font-size: 17px;
+      color: var(--green);
+      margin: 26px 0 8px;
+      font-weight: 700;
+    }
+    p { margin: 0 0 12px; text-align: justify; hyphens: auto; }
+    .gross {
+      border: 1px solid var(--green);
+      padding: 14px 16px;
+      margin: 8px 0 16px;
+      text-align: center;
+      font-weight: 700;
+      font-size: 18px;
+    }
+    .sign {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 22px;
+      margin-top: 28px;
+    }
+    .block {
+      border: 1px solid var(--rule);
+      min-height: 320px;
+      position: relative;
+      padding: 0 0 16px;
+    }
+    .block header {
+      background: var(--green);
+      color: #fff;
+      font-family: "Public Sans", sans-serif;
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: .06em;
+      padding: 8px 12px;
+    }
+    .block .pad { padding: 12px 14px 0; }
+    .block .field {
+      margin: 10px 0 0;
+      font-family: "Public Sans", sans-serif;
+      font-size: 11px;
+      color: var(--muted);
+    }
+    canvas {
+      display: block;
+      width: 100%;
+      height: 110px;
+      border-bottom: 1px solid var(--ink);
+      cursor: crosshair;
+      touch-action: none;
+      background: transparent;
+    }
+    .stamp-wrap {
+      position: absolute;
+      right: 10px;
+      bottom: 12px;
+      width: 118px;
+      height: 118px;
+      pointer-events: none;
+    }
+    .stamp-wrap img { width: 100%; height: 100%; object-fit: contain; }
+    .stamp-empty {
+      width: 118px;
+      height: 118px;
+      position: absolute;
+      right: 10px;
+      bottom: 12px;
+      border: 1px dashed #b9a3a3;
+      border-radius: 50%;
+      display: grid;
+      place-items: center;
+      text-align: center;
+      font-family: "Public Sans", sans-serif;
+      font-size: 10px;
+      color: var(--muted);
+      padding: 12px;
+    }
+    .hint { font-family: "Public Sans", sans-serif; font-size: 11px; color: var(--muted); margin-top: 8px; }
+    .clear {
+      font-family: "Public Sans", sans-serif;
+      font-size: 11px;
+      background: none;
+      border: 0;
+      color: var(--green);
+      cursor: pointer;
+      padding: 0;
+      margin-top: 6px;
+    }
+    footer.meta {
+      margin-top: 28px;
+      font-family: "Public Sans", sans-serif;
+      font-size: 11px;
+      color: var(--muted);
+      text-align: center;
+    }
+    @media print {
+      body { background: #fff; }
+      .bar { display: none; }
+      .sheet { width: auto; margin: 0; box-shadow: none; padding: 12mm 14mm; }
+      .clear { display: none; }
+      input { border-bottom: 1px solid #222; }
+    }
+    @media (max-width: 720px) {
+      .sheet { padding: 24px 18px 40px; }
+      .parties, .sign { grid-template-columns: 1fr; }
+      label.line { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+  <div class="bar">
+    <div>
+      <strong>FORENSIC ENGINEERING ALBANIA SH.P.K.</strong>
+      <span> · Accordo partner Italia · 10% sul lordo</span>
+    </div>
+    <div class="actions">
+      <a class="ghost" href="accordo-partner.pdf">Scarica PDF</a>
+      <button type="button" onclick="window.print()">Stampa / salva PDF</button>
+    </div>
+  </div>
+
+  <article class="sheet">
+    <p class="kicker">ACCORDO DIRETTO · PROTOCOLLO ACC-IT-2026-12</p>
+    <h1>Accordo di collaborazione commerciale</h1>
+    <p class="lede">Tra Forensic Engineering Albania SH.P.K. e il Partner italiano. Provvigione del 10% sull’importo lordo (gross) di ciascuna commessa portata.</p>
+
+    <div class="parties">
+      <div class="party">
+        <h2>PARTE A — LA SOCIETÀ</h2>
+        <p>
+          <b>FORENSIC ENGINEERING ALBANIA SH.P.K.</b><br>
+          NIPT / NUIS L81924004Q<br>
+          Sede: Rruga Tish Daija, Building G-12, Piano 4/A,<br>
+          Komuna e Parisit, Tirana, Albania<br>
+          Marchio: Global Forensic Engineering · forengee.com<br>
+          Firmatario: il CEO / Amministratore<br>
+          in seguito «<b>Forensic Engineering</b>»
+        </p>
+      </div>
+      <div class="party">
+        <h2>PARTE B — IL PARTNER</h2>
+        <label class="line"><span>Ragione sociale</span><input type="text" name="partner_name" autocomplete="organization"></label>
+        <label class="line"><span>P. IVA / C.F.</span><input type="text" name="partner_vat"></label>
+        <label class="line"><span>Sede legale</span><input type="text" name="partner_address"></label>
+        <label class="line"><span>E-mail</span><input type="email" name="partner_email"></label>
+        <label class="line"><span>Legale rapp.</span><input type="text" name="partner_signer"></label>
+        <p style="margin-top:8px">in seguito «<b>il Partner</b>»</p>
+      </div>
+    </div>
+
+    <p>Il presente accordo è concluso in data
+      <input type="text" name="date" placeholder="gg / mm / 2026" style="width:160px; display:inline-block">,
+      tra le Parti di seguito indicate, che dichiarano di avere i poteri per vincolare i rispettivi enti.
+    </p>
+
+    <h3>Premesso</h3>
+    <p>Forensic Engineering fabbrica e fornisce impianti industriali e strutture in acciaio (con progettazione e montaggio in cantiere solo se richiesti). Il Partner opera in Italia e può portare commesse. Le Parti intendono regolare un rapporto <b>diretto</b> tra loro, senza intermediari, con una provvigione fissa sul lordo.</p>
+
+    <h3>Articolo 1 — Oggetto</h3>
+    <p>Il Partner segnala, presenta e porta a Forensic Engineering commesse di fabbricazione e fornitura di impianti industriali e strutture in acciaio, e gli eventuali servizi di progettazione, montaggio, ispezione e certificazione di conformità connessi. Forensic Engineering valuta ogni commessa e, se la accetta, la esegue in proprio. Questo accordo regola solo il rapporto tra le due Parti. Non costituisce società, associazione temporanea, agenzia con rappresentanza, né rapporto di lavoro.</p>
+
+    <h3>Articolo 2 — Provvigione del 10% sul lordo</h3>
+    <div class="gross">10% · dieci percento · sull’importo lordo (gross) imponibile, IVA esclusa</div>
+    <p>Per ogni commessa portata dal Partner e accettata da Forensic Engineering, il Partner matura una provvigione pari al <b>10% (dieci percento) dell’importo lordo imponibile (gross), IVA esclusa</b>, di ciascuna fattura emessa da Forensic Engineering in relazione a quella commessa. Il lordo è l’importo contrattuale di fabbricazione, fornitura e degli eventuali servizi aggiunti, prima dei costi interni di Forensic Engineering. L’IVA resta fuori dal calcolo. Se una commessa è fatturata in più stati di avanzamento, la provvigione si calcola su ciascun importo lordo fatturato.</p>
+
+    <h3>Articolo 3 — Maturazione e pagamento</h3>
+    <p>La provvigione matura solo dopo che Forensic Engineering ha incassato il relativo importo dal committente. Entro 15 giorni dall’incasso, Forensic Engineering comunica al Partner l’importo lordo fatturato e la provvigione. Il Partner emette fattura. Forensic Engineering paga a mezzo bonifico entro 15 giorni dal ricevimento della fattura regolare. Nessuna provvigione è dovuta su importi non incassati, stornati, o su commesse rifiutate.</p>
+
+    <h3>Articolo 4 — Accettazione delle commesse</h3>
+    <p>Il Partner non impegna Forensic Engineering verso terzi. Forensic Engineering può accettare o rifiutare una commessa, per scritto. Una commessa si considera «portata dal Partner» se il Partner l’ha segnalata per iscritto (e-mail sufficiente) prima che Forensic Engineering abbia già un contatto autonomo su quello stesso lavoro.</p>
+
+    <h3>Articolo 5 — Obblighi delle Parti</h3>
+    <p>Il Partner: (a) segnala le commesse in modo chiaro, con nome del committente, sito e natura del lavoro; (b) non presenta Forensic Engineering come proprio dipendente o filiale; (c) non concede sconti o impegni di prezzo in nome di Forensic Engineering; (d) tiene riservate le condizioni di questo accordo.</p>
+    <p>Forensic Engineering: (a) valuta le segnalazioni in tempi ragionevoli; (b) esegue le commesse accettate secondo i disegni e lo scopo concordati; (c) tiene il Partner informato sull’esito; (d) paga la provvigione come all’art. 3.</p>
+
+    <h3>Articolo 6 — Durata e recesso</h3>
+    <p>L’accordo dura 12 mesi dalla data di firma di entrambe le Parti e si rinnova tacitamente di 12 mesi in 12 mesi. Ciascuna Parte può recedere con preavviso scritto di 30 giorni. Il recesso non toglie il diritto alla provvigione sulle commesse già accettate e poi fatturate e incassate.</p>
+
+    <h3>Articolo 7 — Riservatezza</h3>
+    <p>Ciascuna Parte mantiene riservati prezzi, disegni, elenchi committenti e i termini di questo accordo, per la durata del rapporto e per 24 mesi dopo la cessazione, salvo obblighi di legge o consenso scritto dell’altra Parte.</p>
+
+    <h3>Articolo 8 — Legge e foro</h3>
+    <p>L’accordo è regolato dalla legge italiana. Per qualsiasi controversia è competente il foro della sede legale del Partner, salvo inderogabili disposizioni di legge.</p>
+
+    <h3>Articolo 9 — Firma e timbro</h3>
+    <p>L’accordo è concluso con la firma del CEO di Forensic Engineering e del legale rappresentante del Partner, ciascuna accompagnata dal timbro della rispettiva società. Due originali di uguale valore, uno per Parte.</p>
+
+    <div class="sign">
+      <section class="block">
+        <header>FORENSIC ENGINEERING ALBANIA SH.P.K. — CEO</header>
+        <div class="pad">
+          <div class="field">Nome e cognome del CEO</div>
+          <input type="text" name="ceo_name" placeholder="CEO / Amministratore">
+          <div class="field">Luogo e data</div>
+          <input type="text" name="ceo_place">
+          <div class="field">Firma del CEO</div>
+          <canvas id="sig-fea" width="640" height="220"></canvas>
+          <button type="button" class="clear" data-clear="sig-fea">Cancella firma</button>
+        </div>
+        <div class="stamp-wrap"><img src="fea-company-stamp.png" alt="Timbro Forensic Engineering Albania SH.P.K."></div>
+      </section>
+      <section class="block">
+        <header>IL PARTNER — LEGALE RAPPRESENTANTE</header>
+        <div class="pad">
+          <div class="field">Nome e cognome del firmatario</div>
+          <input type="text" name="partner_sign_name">
+          <div class="field">Luogo e data</div>
+          <input type="text" name="partner_place">
+          <div class="field">Firma del Partner</div>
+          <canvas id="sig-partner" width="640" height="220"></canvas>
+          <button type="button" class="clear" data-clear="sig-partner">Cancella firma</button>
+          <p class="hint">Apporre il timbro della società partner nel cerchio.</p>
+        </div>
+        <div class="stamp-empty">Timbro del Partner</div>
+      </section>
+    </div>
+    <p class="footer meta">NIPT L81924004Q · Tirana · forengee.com · Il timbro di Forensic Engineering è già apposto a sinistra.</p>
+  </article>
+  <script>
+    function bindPad(id) {
+      const canvas = document.getElementById(id);
+      const ctx = canvas.getContext("2d");
+      const scale = () => {
+        const ratio = window.devicePixelRatio || 1;
+        const w = canvas.clientWidth;
+        const h = canvas.clientHeight;
+        canvas.width = w * ratio;
+        canvas.height = h * ratio;
+        ctx.setTransform(ratio, 0, 0, ratio, 0, 0);
+        ctx.lineWidth = 1.8;
+        ctx.lineCap = "round";
+        ctx.strokeStyle = "#1c1915";
+      };
+      scale();
+      let drawing = false;
+      const pos = (e) => {
+        const r = canvas.getBoundingClientRect();
+        const t = e.touches ? e.touches[0] : e;
+        return { x: t.clientX - r.left, y: t.clientY - r.top };
+      };
+      const start = (e) => { drawing = true; const p = pos(e); ctx.beginPath(); ctx.moveTo(p.x, p.y); e.preventDefault(); };
+      const move = (e) => { if (!drawing) return; const p = pos(e); ctx.lineTo(p.x, p.y); ctx.stroke(); e.preventDefault(); };
+      const end = () => { drawing = false; };
+      canvas.addEventListener("mousedown", start);
+      canvas.addEventListener("mousemove", move);
+      window.addEventListener("mouseup", end);
+      canvas.addEventListener("touchstart", start, { passive: false });
+      canvas.addEventListener("touchmove", move, { passive: false });
+      canvas.addEventListener("touchend", end);
+      window.addEventListener("resize", scale);
+      return ctx;
+    }
+    bindPad("sig-fea");
+    bindPad("sig-partner");
+    document.querySelectorAll("[data-clear]").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        const c = document.getElementById(btn.getAttribute("data-clear"));
+        c.getContext("2d").clearRect(0, 0, c.width, c.height);
+      });
+    });
+  </script>
+</body>
+</html>
